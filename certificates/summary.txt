@@ -1,0 +1,10 @@
+5738 certificates, 5736 of hyperbolic knots; not shown to be hyperbolic: 13n_4587 13n_4639
+b = mr = 4, 13 crossings, cover: 55
+b = mr = 4, 14 crossings, cover: 2713
+b = mr = 4, 13 crossings, matrix: 243
+b = mr = 4, 14 crossings, matrix: 2689
+b = mr = 4, 14 crossings, tower: 6
+b = mr = 5, 14 crossings, cover: 30
+b = mr = 4, genus at least: {0: 1, 1: 41, 2: 219, 3: 1167, 4: 2751, 5: 1527}
+b = mr = 5, genus at least: {4: 10, 5: 20}
+42 knots with b = mr = 4 for which Theorem C uses Theorem B: 13n_2934 13n_2954 14n_16 14n_82 14n_101 14n_318 14n_1257 14n_1380 14n_1401 14n_1468 14n_2601 14n_3286 14n_3289 14n_3322 14n_3411 14n_3529 14n_3811 14n_3856 14n_3951 14n_3965 14n_3967 14n_4050 14n_4187 14n_4190 14n_4193 14n_7565 14n_7674 14n_11984 14n_12283 14n_14136 14n_14219 14n_19265 14n_20333 14n_20334 14n_20344 14n_20345 14n_20581 14n_20685 14n_20688 14n_20693 14n_22185 14n_23531

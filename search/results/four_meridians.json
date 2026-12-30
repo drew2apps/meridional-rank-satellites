@@ -1,0 +1,148 @@
+[
+ {
+  "knot": "8_20",
+  "genus": 2,
+  "mu": "ba",
+  "lambda": "AAABBBAAAB",
+  "a": 1,
+  "p": -2,
+  "factors": [
+   [
+    "AA",
+    -1
+   ],
+   [
+    "BAA",
+    -1
+   ],
+   [
+    "bABBAA",
+    -1
+   ],
+   [
+    "bab",
+    1
+   ]
+  ],
+  "relator": "aabbaabbaaBAAAB",
+  "identity": [
+   "AAABaabbABBAAABaabbaabbaabaaabbaaB",
+   "AAABaabbaabbaaB",
+   ""
+  ],
+  "commutator": [
+   "AAABaabbbaaabAABBB",
+   "AAABaabbaabbaaB",
+   ""
+  ]
+ },
+ {
+  "knot": "8_20",
+  "genus": 2,
+  "mu": "ba",
+  "lambda": "AAABBBAAAB",
+  "a": 1,
+  "p": 0,
+  "factors": [
+   [
+    "ABAA",
+    -1
+   ],
+   [
+    "A",
+    1
+   ],
+   [
+    "baa",
+    1
+   ],
+   [
+    "babaaa",
+    -1
+   ]
+  ],
+  "relator": "aabbaabbaaBAAAB",
+  "identity": [
+   "AAABaabbaabaabbaaBAAABaabbbaaB",
+   "AAABaabbaabbaaB",
+   ""
+  ],
+  "commutator": [
+   "AAABaabbbaaabAABBB",
+   "AAABaabbaabbaaB",
+   ""
+  ]
+ },
+ {
+  "knot": "9_42",
+  "genus": 2,
+  "mu": "AB",
+  "lambda": "BBAbbABBabababa",
+  "a": 1,
+  "p": 2,
+  "factors": [
+   [
+    "Ba",
+    1
+   ],
+   [
+    "b",
+    1
+   ],
+   [
+    "aabb",
+    -1
+   ],
+   [
+    "A",
+    1
+   ]
+  ],
+  "relator": "aaaabbABBBAbb",
+  "identity": [
+   "AAAABBabbbaBB",
+   ""
+  ],
+  "commutator": [
+   "ABBBAbbABBabbbaBBabb",
+   "AAAABBabbbaBB",
+   ""
+  ]
+ },
+ {
+  "knot": "9_42",
+  "genus": 2,
+  "mu": "AB",
+  "lambda": "BBAbbABBabababa",
+  "a": 1,
+  "p": 4,
+  "factors": [
+   [
+    "Ba",
+    1
+   ],
+   [
+    "a",
+    1
+   ],
+   [
+    "A",
+    1
+   ],
+   [
+    "Ab",
+    1
+   ]
+  ],
+  "relator": "aaaabbABBBAbb",
+  "identity": [
+   "AAAABBabbbaBB",
+   ""
+  ],
+  "commutator": [
+   "ABBBAbbABBabbbaBBabb",
+   "AAAABBabbbaBB",
+   ""
+  ]
+ }
+]

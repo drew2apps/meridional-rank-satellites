@@ -1,0 +1,2 @@
+3116 knots, 16 with a slope inside the bounds: K2_1 K3_2 K4_1 K4_2 K5_2 K5_3 K6_1 K6_2 K7_1 K7_2 K8_1 K8_2 K9_1 K9_2 K10_1 K10_2
+next: K5_9 with ratio 1.0191

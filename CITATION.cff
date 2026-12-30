@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use these results or programs, please cite the paper and this repository."
+title: "meridional-rank-satellites: certificates and programs for \"Meridional rank of cables and Whitehead doubles of four-bridge knots\""
+type: software
+version: 1.0.0
+date-released: 2026-12-30
+doi: 10.5281/zenodo.25799827
+authors:
+  - family-names: Carlson
+    given-names: Drew
+    orcid: "https://orcid.org/0009-0002-2198-2181"
+repository-code: "https://github.com/drew2apps/meridional-rank-satellites"
+license: Apache-2.0
+abstract: >-
+  Certificates which show that 5,738 knots with 13 or 14 crossings have equal bridge number and meridional rank, a
+  program that checks them, and programs for the other computations in the paper on the meridional rank of cables and
+  Whitehead doubles.
+keywords:
+  - knots
+  - meridional rank conjecture
+  - bridge number
+  - satellite knots
+  - Whitehead doubles
+  - hyperbolic knots
+preferred-citation:
+  type: article
+  title: "Meridional rank of cables and Whitehead doubles of four-bridge knots"
+  year: 2026
+  doi: 10.5281/zenodo.25799827
+  authors:
+    - family-names: Carlson
+      given-names: Drew
+      orcid: "https://orcid.org/0009-0002-2198-2181"

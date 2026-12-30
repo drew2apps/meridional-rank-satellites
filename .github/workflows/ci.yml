@@ -1,0 +1,66 @@
+name: CI
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  certificates:
+    name: Certificates
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: '3.12'
+      - name: Install the packages
+        run: pip install -r requirements.txt
+      - name: Files are unchanged
+        run: sha256sum -c --quiet MANIFEST.sha256
+      - name: Check all certificates
+        run: |
+          python3 certificates/check.py certificates/certificates.jsonl result.csv
+          diff result.csv certificates/result.csv
+      - name: False certificates must be rejected
+        run: python3 certificates/check_rejected.py
+      - name: Names and counts
+        run: |
+          python3 certificates/check_names.py
+          python3 certificates/summary.py | diff - certificates/summary.txt
+
+  searches:
+    name: Other computations and figures
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.1.0
+      - uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6.3.0
+        with:
+          python-version: '3.12'
+      - name: Install the packages
+        run: pip install -r requirements.txt
+      - name: Coxeter quotients
+        run: |
+          python3 search/coxeter.py certificates/certificates.jsonl coxeter.csv
+          diff coxeter.csv search/results/coxeter.csv
+      - name: Double branched covers
+        run: |
+          python3 search/double_covers.py certificates/certificates.jsonl double_covers.csv
+          diff double_covers.csv search/results/double_covers.csv
+      - name: Products of four meridians
+        run: python3 search/four_meridians.py check search/results/four_meridians.json
+      - name: Lengths on the cusps
+        run: python3 search/lengths.py | diff - search/results/lengths.txt
+      - name: Products of two and three meridians, for every 40th knot of the census
+        run: |
+          python3 search/products.py sample.csv 0 40
+          test "$(wc -l < sample.csv)" -eq 79
+          if grep -vxFf search/results/products.csv sample.csv; then exit 1; fi
+      - name: Draw the figures
+        run: python3 paper/figures/make_figures.py
